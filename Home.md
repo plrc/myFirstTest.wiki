@@ -7,7 +7,7 @@ Welcome to the myFirstTest
 * 펀드
 * 부동산
 
-[[일본 부동산 폭락]]
+* [[일본 부동산 폭락]]을 배우자
 
 
 # 어학
